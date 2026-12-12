@@ -57,6 +57,7 @@ These come from Meta's Reels ad spec, TikTok's In-Feed template, and widely repo
 - [Reels safe-zone checker](https://getrazzle.com/tools/reels-safe-zone) **(ours)** - Shows what the app's buttons and caption cover on your video. The video stays on your device.
 - [Landscape to vertical](https://getrazzle.com/tools/landscape-to-vertical-video) **(ours)** - Turns a horizontal video into a 9:16 one.
 - [Caption checker](https://getrazzle.com/tools/caption-checker) **(ours)** - Checks a caption's length and where it gets cut off with "more".
+- [TikTok money calculator](https://tkmetrics.com/tiktok-money-calculator/) - Free estimate of what a TikTok account's views earn from Creator Rewards and what brands pay per sponsored video, from a username or your own follower and view counts.
 
 ## Official creator guides
 
