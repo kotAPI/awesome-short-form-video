@@ -39,6 +39,7 @@ These come from Meta's Reels ad spec, TikTok's In-Feed template, and widely repo
 - [VN](https://www.vlognow.me) - Free phone and desktop editor with a timeline closer to a desktop app.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Professional desktop editor with a capable free version.
 - [Canva](https://www.canva.com) - Templates and simple video editing in the browser.
+- [Vidmoat](https://vidmoat.com) - Browser video editor with an AI agent: describe the short you want and it cuts, captions, reframes to 9:16 and adds music on a timeline you can still edit. Suits creators who want to hand off the first cut.
 
 ## Captions and repurposing
 
