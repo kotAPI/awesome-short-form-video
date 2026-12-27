@@ -10,6 +10,7 @@ Entries marked **(ours)** are run by the team that maintains this list. Everythi
 
 - [Specs](#specs)
 - [Editing apps](#editing-apps)
+- [Photo-to-video](#photo-to-video)
 - [Captions and repurposing](#captions-and-repurposing)
 - [Music and beat](#music-and-beat)
 - [Free checkers and converters](#free-checkers-and-converters)
@@ -39,6 +40,10 @@ These come from Meta's Reels ad spec, TikTok's In-Feed template, and widely repo
 - [VN](https://www.vlognow.me) - Free phone and desktop editor with a timeline closer to a desktop app.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Professional desktop editor with a capable free version.
 - [Canva](https://www.canva.com) - Templates and simple video editing in the browser.
+
+## Photo-to-video
+
+- [LobbyClip](https://www.lobbyclip.com/) - Turns two photos of friends, couples or pets into 1–15 second duo clips, including portrait output at 480p or 720p; paid.
 
 ## Captions and repurposing
 
