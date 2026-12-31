@@ -11,6 +11,7 @@ Entries marked **(ours)** are run by the team that maintains this list. Everythi
 - [Specs](#specs)
 - [Editing apps](#editing-apps)
 - [Captions and repurposing](#captions-and-repurposing)
+- [AI video generators](#ai-video-generators)
 - [Music and beat](#music-and-beat)
 - [Free checkers and converters](#free-checkers-and-converters)
 - [Official creator guides](#official-creator-guides)
@@ -46,6 +47,10 @@ These come from Meta's Reels ad spec, TikTok's In-Feed template, and widely repo
 - [Descript](https://www.descript.com) - Edit video by editing its transcript.
 - [OpusClip](https://www.opus.pro) - Cuts long videos into short clips automatically.
 - [Submagic](https://www.submagic.co) - Animated captions for short-form video.
+
+## AI video generators
+
+- [MartLLM](https://martllm.com/create?ref=agent:awesome-short-form-video) - Makes short clips from a text prompt or a photo with Kling, Seedance, Veo and other video models, in 9:16 or other shapes, in the browser or through one API key. Prepaid and charged per video, with a free price check before you start. Suits creators who want to try several video models from one account.
 
 ## Music and beat
 
