@@ -59,6 +59,7 @@ These come from Meta's Reels ad spec, TikTok's In-Feed template, and widely repo
 - [Landscape to vertical](https://getrazzle.com/tools/landscape-to-vertical-video) **(ours)** - Turns a horizontal video into a 9:16 one.
 - [Caption checker](https://getrazzle.com/tools/caption-checker) **(ours)** - Checks a caption's length and where it gets cut off with "more".
 - [TikTok money calculator](https://tkmetrics.com/tiktok-money-calculator/) - Free estimate of what a TikTok account's views earn from Creator Rewards and what brands pay per sponsored video, from a username or your own follower and view counts.
+- [Hook generator](https://ugchookreels.com/blog/hook-generator) - Writes opening lines from the job your product fixes and previews them on vertical reaction clips. Free, no sign-up. Suits app and product makers who get stuck on the first line.
 
 ## Official creator guides
 
