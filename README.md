@@ -59,6 +59,7 @@ These come from Meta's Reels ad spec, TikTok's In-Feed template, and widely repo
 - [Landscape to vertical](https://getrazzle.com/tools/landscape-to-vertical-video) **(ours)** - Turns a horizontal video into a 9:16 one.
 - [Caption checker](https://getrazzle.com/tools/caption-checker) **(ours)** - Checks a caption's length and where it gets cut off with "more".
 - [TikTok money calculator](https://tkmetrics.com/tiktok-money-calculator/) - Free estimate of what a TikTok account's views earn from Creator Rewards and what brands pay per sponsored video, from a username or your own follower and view counts.
+- [ShortsMonkey Hot Today](https://www.shortsmonkey.com/en/hot-today) - Lets Shorts creators check a video's views, upload date and channel size side by side when researching topics.
 
 ## Official creator guides
 
